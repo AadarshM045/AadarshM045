@@ -1,33 +1,28 @@
-<p>
-  <a href="https://github.com/aadarshm045">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=aadarshm045&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F233892037%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=aadarshm045&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F233892037%3Fv%3D4&amp;mode=light" alt="aadarshm045 — Architectural Blueprint CAD" width="100%"></picture>
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=aadarshm045&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=aadarshm045&mode=dark&v=2026-11-11" width="100%" alt="Aadarsh Mishra's repositories as a metro map, one line per language" />
+</picture>
 
-<p>
-  <a href="https://github.com/aadarshm045"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=aadarshm045&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=aadarshm045&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@aadarshm045" height="32"></picture></a>
-  <a href="https://github.com/AadarshM045/AI_ML_Learning_Roadmap"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=aadarshm045&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=AI_ML_Learning_Roadmap&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=aadarshm045&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=AI_ML_Learning_Roadmap&amp;mode=light" alt="AI_ML_Learning_Roadmap" height="32"></picture></a>
-  <a href="https://github.com/aadarshm045?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=aadarshm045&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=aadarshm045&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
-</p>
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=aadarshm045&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=aadarshm045&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=aadarshm045&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=aadarshm045&mode=dark&v=2026-11-11" width="100%" alt="About Aadarsh Mishra: Exploring the intersection of AI, engineering, and innovation" />
+</picture>
 
-<p>
-  <a href="https://github.com/AadarshM045/AI_ML_Learning_Roadmap"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=aadarshm045&amp;skin=blueprint-cad&amp;i=0&amp;r=AI_ML_Learning_Roadmap&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=aadarshm045&amp;skin=blueprint-cad&amp;i=0&amp;r=AI_ML_Learning_Roadmap&amp;mode=light" alt="AI_ML_Learning_Roadmap" width="49%"></picture></a>&nbsp;<a href="https://github.com/AadarshM045/Aadarsh-DSA"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=aadarshm045&amp;skin=blueprint-cad&amp;i=1&amp;r=Aadarsh-DSA&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=aadarshm045&amp;skin=blueprint-cad&amp;i=1&amp;r=Aadarsh-DSA&amp;mode=light" alt="Aadarsh-DSA" width="49%"></picture></a>
-</p>
+<a href="https://github.com/AadarshM045/AI_ML_Learning_Roadmap"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aadarshm045&i=0&r=AI_ML_Learning_Roadmap&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aadarshm045&i=0&r=AI_ML_Learning_Roadmap&mode=dark&v=2026-11-11" width="49%" alt="AI_ML_Learning_Roadmap: A structured roadmap to master Python, OOP, Data Handling, Machine Learning, and AI App Deployment  from scratch to production." /></picture></a> <a href="https://github.com/AadarshM045/Aadarsh-DSA"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aadarshm045&i=1&r=Aadarsh-DSA&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aadarshm045&i=1&r=Aadarsh-DSA&mode=dark&v=2026-11-11" width="49%" alt="Aadarsh-DSA: C++ implementations of Data Structures &amp; Algorithms (LeetCode &amp; practice problems). Includes clean code, time/space analysis, and topic-wise organization for learning and interview prep." /></picture></a>
+<a href="https://github.com/AadarshM045/AadarshM045"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aadarshm045&i=2&r=AadarshM045&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aadarshm045&i=2&r=AadarshM045&mode=dark&v=2026-11-11" width="49%" alt="AadarshM045: " /></picture></a> <a href="https://github.com/AadarshM045/support-ticket-sorter"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aadarshm045&i=3&r=support-ticket-sorter&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aadarshm045&i=3&r=support-ticket-sorter&mode=dark&v=2026-11-11" width="49%" alt="support-ticket-sorter: Sorts customer support tickets by category and priority using an LLM, comparing two prompts on accuracy, cost and speed. Built with Python, Groq and Pydantic." /></picture></a>
 
-<p>
-  <a href="https://github.com/AadarshM045/support-ticket-sorter"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=aadarshm045&amp;skin=blueprint-cad&amp;i=2&amp;r=support-ticket-sorter&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=aadarshm045&amp;skin=blueprint-cad&amp;i=2&amp;r=support-ticket-sorter&amp;mode=light" alt="support-ticket-sorter" width="49%"></picture></a>&nbsp;<a href="https://github.com/AadarshM045/mood-journal-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=aadarshm045&amp;skin=blueprint-cad&amp;i=3&amp;r=mood-journal-cli&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=aadarshm045&amp;skin=blueprint-cad&amp;i=3&amp;r=mood-journal-cli&amp;mode=light" alt="mood-journal-cli" width="49%"></picture></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=aadarshm045&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=aadarshm045&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, Python, C++, HTML" />
+</picture>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=aadarshm045&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=aadarshm045&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=aadarshm045&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=aadarshm045&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<p>
-  <a href="https://github.com/aadarshm045"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=aadarshm045&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=aadarshm045&amp;skin=blueprint-cad&amp;mode=light" alt="aadarshm045's contribution space shooter" width="100%"></picture></a>
-</p>
+<a href="https://github.com/aadarshm045">GitHub</a>
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aadarshm045">GitSkins</a></sub>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
